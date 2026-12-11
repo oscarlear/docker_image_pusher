@@ -108,8 +108,10 @@
 #nginx:1.30.8
 #nginx:1.30.8-perl
 #--platform=linux/arm64 nginx:1.30.8-perl
-nginx:1.30.8-alpine
---platform=linux/arm64 nginx:1.30.8-alpine
+#nginx:1.30.8-alpine
+#--platform=linux/arm64 nginx:1.30.8-alpine
+nginx:1.31.11-alpine
+--platform=linux/arm64 nginx:1.31.11-alpine
 
 #mysql:8.4.8
 #redis:7.4.7
